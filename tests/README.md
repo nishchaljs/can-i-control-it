@@ -1,5 +1,7 @@
 # How to run the tests
 
+This page covers round 1. For the goose desktop app and Home Assistant, see [round 2](round-2/README.md). For Siri, see [round 4](round-4/README.md).
+
 The tests use harmless commands inside a temporary folder called `home`, next to these files. Nothing outside it is changed. No account, no real AI model and no robot are needed. Plan about 30 minutes, mostly for installing.
 
 | File | What it does |
