@@ -2,7 +2,7 @@
 
 ## 0.9.0 (January 2027)
 - First draft of the checklist, open for comments.
-- Pilot on goose and Reachy Mini, with test scripts and raw results.
+- First pilot, with test scripts and raw results.
 - Published on Zenodo: https://doi.org/10.5281/zenodo.25855899
 
 ## Pilot round 2 (January 2027)
@@ -13,6 +13,7 @@
 - Repeated the Home Assistant requests with a real local AI model.
 
 ## Pilot round 4 (January 2027)
+- Removed an early test of Reachy Mini, a robot kit for builders, because its users are mostly technical. It is still in the history of this repository.
 - After a review, corrected some answers in the comparison so that all products are judged in the same way.
 - Siri on an iPhone with a pretend home, and a table that compares all three products.
 - Added a [working draft of version 1.0](checklist/version-1.0-working-draft.md). Version 0.9 has not changed.

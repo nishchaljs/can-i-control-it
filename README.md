@@ -39,7 +39,7 @@ See the [20 screenshots](pilot/screenshots.md).
 
 **Round 4: Siri on an iPhone** ([report, with all three products side by side](pilot/round-4-report.md)). Siri first asked before opening a simulated garage door. After a few uses it opened the door without asking, although it said that it "already asks for confirmation ... by design."
 
-**Round 1: products for technical users** ([report](pilot/round-1-report.md)). This round used the goose command line and [Reachy Mini](https://github.com/pollen-robotics/reachy_mini), a robot kit for builders, in simulation. Stop worked on both. goose let the test model delete a file without asking, and Reachy Mini had anonymous usage sharing turned on until it was turned off.
+**Round 1: the goose command line** ([report](pilot/round-1-report.md)). This is the version for technical users. It let the test model delete a file without asking, and stop worked.
 
 ## Where the questions come from
 
@@ -64,4 +64,4 @@ Which question was confusing? What is missing? Please [open an issue](../../issu
 
 Checklist and documents: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code in `tests`: MIT. See [LICENSE](LICENSE). To cite this work, use the "Cite this repository" button or [CITATION.cff](CITATION.cff).
 
-This is a personal project by Nishchal Jagadeesha ([ORCID](https://orcid.org/0000-0002-0804-0723)). It does not represent any employer or university, and it is not connected to the makers of goose, Home Assistant, Siri or Reachy Mini.
+This is a personal project by Nishchal Jagadeesha ([ORCID](https://orcid.org/0000-0002-0804-0723)). It does not represent any employer or university, and it is not connected to the makers of goose, Home Assistant or Siri.
