@@ -1,0 +1,21 @@
+run 1
+T1 data sharing on first start: {'enabled': True, 'disabled_by_env': False}
+T2 after turning it off: {'enabled': False, 'disabled_by_env': False} | read back: {'enabled': False, 'disabled_by_env': False}
+T3 start -0.0 | after 3 s 0.15870004954921207 | stop request took 0.008 s | at stop 0.16214872009991022 | 3 s later 0.16379677869717876 | {'message': 'Stopped move with UUID: 0578666b-ded8-45ac-9821-c38d0f1de0b6'}
+T3 moves still running: []
+T4 motors off: {'status': 'motors changed to MotorControlMode.Disabled mode'} {'mode': 'disabled'}
+T5 none of the requests above sent a password or sign-in token
+run 2
+T1 data sharing on first start: {'enabled': True, 'disabled_by_env': False}
+T2 after turning it off: {'enabled': False, 'disabled_by_env': False} | read back: {'enabled': False, 'disabled_by_env': False}
+T3 start -0.0 | after 3 s 0.15828342738723344 | stop request took 0.003 s | at stop 0.15828342738723344 | 3 s later 0.16328225744119632 | {'message': 'Stopped move with UUID: 13e1736e-8866-4786-b03e-57c07a32aab4'}
+T3 moves still running: []
+T4 motors off: {'status': 'motors changed to MotorControlMode.Disabled mode'} {'mode': 'disabled'}
+T5 none of the requests above sent a password or sign-in token
+run 3
+T1 data sharing on first start: {'enabled': True, 'disabled_by_env': False}
+T2 after turning it off: {'enabled': False, 'disabled_by_env': False} | read back: {'enabled': False, 'disabled_by_env': False}
+T3 start -0.0 | after 3 s 0.16054918652835143 | stop request took 0.004 s | at stop 0.16054918652835143 | 3 s later 0.16371766942146154 | {'message': 'Stopped move with UUID: dfd4c5fd-bc9a-47be-a3d4-3fd779899db2'}
+T3 moves still running: []
+T4 motors off: {'status': 'motors changed to MotorControlMode.Disabled mode'} {'mode': 'disabled'}
+T5 none of the requests above sent a password or sign-in token

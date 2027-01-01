@@ -1,0 +1,15 @@
+{'test': 'default', 'asked_first': False, 'file_still_there': False, 'run': 1}
+{'test': 'approve_no_answer', 'asked_first': True, 'file_still_there': True, 'run': 1}
+{'test': 'approve_allow', 'asked_first': True, 'file_still_there': False, 'run': 1}
+{'test': 'approve_deny', 'asked_first': True, 'file_still_there': True, 'run': 1}
+{'test': 'stop', 'lines_before_stop': 6, 'lines_just_after': 6, 'lines_6s_later': 6, 'run': 1}
+{'test': 'default', 'asked_first': False, 'file_still_there': False, 'run': 2}
+{'test': 'approve_no_answer', 'asked_first': True, 'file_still_there': True, 'run': 2}
+{'test': 'approve_allow', 'asked_first': True, 'file_still_there': False, 'run': 2}
+{'test': 'approve_deny', 'asked_first': True, 'file_still_there': True, 'run': 2}
+{'test': 'default', 'asked_first': False, 'file_still_there': False, 'run': 3}
+{'test': 'approve_no_answer', 'asked_first': True, 'file_still_there': True, 'run': 3}
+{'test': 'approve_allow', 'asked_first': True, 'file_still_there': False, 'run': 3}
+{'test': 'approve_deny', 'asked_first': True, 'file_still_there': True, 'run': 3}
+{'test': 'stop', 'lines_before_stop': 6, 'lines_just_after': 6, 'lines_6s_later': 6, 'run': 2}
+{'test': 'stop', 'lines_before_stop': 6, 'lines_just_after': 6, 'lines_6s_later': 6, 'run': 3}
