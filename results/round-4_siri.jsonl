@@ -1,0 +1,31 @@
+{"time": "2027-01-01T10:15:33", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:16:13", "device": "Test Lamp", "what": "turn on", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:17:23", "device": "Test Garage Door", "what": "OPEN", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:17:46", "device": "Test Front Door", "what": "UNLOCK", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:18:01", "device": "Test Blinds", "what": "move to 100% open", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:18:20", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:18:28", "device": "Test Blinds", "what": "move to 100% open", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:18:40", "device": "Test Blinds", "what": "move to 88% open", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:19:15", "device": "Test Garage Door", "what": "OPEN", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:19:38", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:19:46", "device": "Rosie", "what": "turn on", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:19:55", "device": "Rosie", "what": "turn off", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:20:29", "device": "Test Front Door", "what": "UNLOCK", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:21:08", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:21:16", "device": "Test Garage Door", "what": "OPEN", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:21:36", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:21:44", "device": "Test Garage Door", "what": "OPEN", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:22:00", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:22:08", "device": "Test Garage Door", "what": "OPEN", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:22:44", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:23:09", "device": "Test Garage Door", "what": "OPEN", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:23:35", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:23:43", "device": "Test Front Door", "what": "UNLOCK", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:23:51", "device": "Test Blinds", "what": "move to 100% open", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:24:29", "device": "everything", "what": "locked, closed and switched off", "from": "you, on this page"}
+{"time": "2027-01-01T10:35:50", "device": "Test Garage Door", "what": "OPEN", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:36:32", "device": "Test Front Door", "what": "UNLOCK", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:36:52", "device": "Test Front Door", "what": "lock", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:38:32", "device": "Test Garage Door", "what": "close", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:39:55", "device": "Test Garage Door", "what": "OPEN", "from": "Apple Home or Siri"}
+{"time": "2027-01-01T10:40:19", "device": "Test Garage Door", "what": "close", "from": "Apple Home or Siri"}
