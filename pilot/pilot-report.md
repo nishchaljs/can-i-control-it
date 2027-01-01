@@ -2,7 +2,7 @@
 
 Nishchal Jagadeesha, January 2027. CC BY 4.0.
 
-Round 1 used the goose command line and Reachy Mini, a robot kit for builders ([round 1 report](round-1-report.md)). Most of their users are technical. Round 2 looks at products that other people may also meet. The goal is still to test **the checklist**, not to rank products.
+Round 1 used the goose command line ([round 1 report](round-1-report.md)). Most of its users are technical. Round 2 looks at products that other people may also meet. The goal is still to test **the checklist**, not to rank products.
 
 | | goose desktop app | Home Assistant |
 |---|---|---|
@@ -73,7 +73,7 @@ Stars mark the questions to take most seriously.
 ## What this teaches the checklist
 
 1. **New question: "Can I stop it in the same way that I started it?"** If you can start a robot by talking, you should be able to stop it by talking.
-2. **New question: "Who else can control it or see through it?"** Round 1 found this too. It matters in a shared home.
+2. **New question: "Who else can control it or see through it?"** It matters in a shared home.
 3. **Question 3 should go further.** It should also ask: "Does the record show if I did it or the AI did it?"
 4. **"Partly" is needed.** It was the right answer for 12 of 30 items.
 
