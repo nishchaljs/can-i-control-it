@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this checklist or the tests, please cite it as below."
+title: "Can I Control It? A plain-language checklist for AI agents and home robots"
+version: 0.9.0
+type: dataset
+authors:
+  - family-names: Jagadeesha
+    given-names: Nishchal
+    orcid: "https://orcid.org/0000-0002-0804-0723"
+license: CC-BY-4.0
+keywords:
+  - AI agents
+  - home robots
+  - human oversight
+  - privacy
+  - older adults
+  - accessibility
