@@ -2,7 +2,7 @@
 
 **A plain-language checklist for AI agents and home robots, with a small pilot that anyone can repeat.**
 
-Version 0.9, draft for comment, January 2027
+Version 0.9, draft for comment, January 2027. DOI: [10.5281/zenodo.25855899](https://doi.org/10.5281/zenodo.25855899)
 
 AI agents can send messages, change files and buy things for you. Home robots can move, watch and listen in your home. This project asks one question: **can the person using it see, limit, approve, stop and change what it does?**
 
@@ -38,6 +38,10 @@ The goose tests and the robot stop test were run three times on each of two comp
 ## Where the questions come from
 
 The checklist builds on a peer-reviewed study with 14 older adults, [Privacy is Not One-Click (ACM CHI 2026)](https://doi.org/10.1145/3772318.3791320), on a [free design guide](https://doi.org/10.5281/zenodo.25676404) based on it, and on other research listed in the checklist.
+
+## Related project
+
+[MobiRAG](https://github.com/nishchaljs/MobiRAG) is my open-source Android app that answers questions about your PDF files entirely on your phone. It requests no internet permission. It is an example of keeping personal information on the device, which question 6 of the checklist asks about.
 
 ## Limits
 
