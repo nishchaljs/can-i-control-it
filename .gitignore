@@ -3,3 +3,12 @@ __pycache__/
 *.log
 .venv/
 .DS_Store
+venv/
+runs/
+pairing.state
+siri-log.jsonl
+node_modules/
+tests/round-2/app/
+tests/round-2/out/
+out.jsonl
+goose_desktop_results.jsonl
