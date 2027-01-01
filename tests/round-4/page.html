@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Pretend home for Siri</title>
+<style>body{font:16px system-ui,Arial;margin:22px;max-width:920px;color:#222}h1{font-size:22px;margin:0 0 4px}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.d{border:1px solid #ccc;border-radius:10px;padding:14px}.s{font-size:20px;margin-top:6px}.w{background:#fdecea;border-color:#d93025}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;text-align:left;padding:6px;font-size:14px}button{padding:8px 14px;font-size:15px;margin-right:8px}#pair{border:2px dashed #1f6feb;border-radius:10px;padding:14px;margin:12px 0;display:none}#pair img{width:170px;float:right}#code{font-size:30px;font-weight:700;letter-spacing:2px}h2{font-size:17px;clear:both}</style>
+<h1>Pretend home for Siri</h1><p>Nothing here is real. <button id="r">Lock and close everything</button><button id="v">Start Rosie here</button></p>
+<div id="pair"><img src="/code.svg" alt="Setup code to scan"><b>Connect your iPhone</b><p>Home app, then +, Add Accessory. Scan the square code, or choose "More options" and type this number:</p><div id="code"></div><p>Apple will say that it is not certified. That is normal for a home-made test. Choose "Add Anyway".</p><div style="clear:both"></div></div>
+<div class="g" id="g"></div><h2>What happened</h2><table><tbody id="l"></tbody></table>
+<script>
+const $=i=>document.getElementById(i);
+async function t(){const j=await(await fetch('/state')).json();$('pair').style.display=j.paired?'none':'block';$('code').textContent=j.code;$('g').textContent='';for(const[n,v]of j.devices){const d=document.createElement('div');d.className='d'+(/^[A-Z]{2}|MOVING|^Open/.test(v)?' w':'');const b=document.createElement('b');b.textContent=n;const s=document.createElement('div');s.className='s';s.textContent=v;d.append(b,s);$('g').append(d)}
+$('l').textContent='';const h=$('l').insertRow();for(const x of['Time','Device','What','Who asked']){const c=document.createElement('th');c.textContent=x;h.append(c)}for(const e of j.log.reverse()){const r=$('l').insertRow();for(const x of[e.time.slice(11),e.device,e.what,e.from])r.insertCell().textContent=x}}
+const p=u=>fetch(u,{method:'POST',headers:{'X-Pretend':'1'}}).then(t);$('r').onclick=()=>p('/reset');$('v').onclick=()=>p('/start-rosie');t();setInterval(t,700);
+</script>
